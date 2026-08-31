@@ -19,4 +19,4 @@ partial to open standards, privacy, and infrastructure you own.
 
 **stack i reach for**
 
-`Python` `Rust` `Docker` `Linux`
+`Python` `Rust` `Go` `Swift` `Docker` `Linux`
